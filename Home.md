@@ -7,4 +7,4 @@ If anything is unclear or you spot typos in the text, feel free to edit the wiki
 * For Windows look [here](https://github.com/Klettner/MM-Remote/wiki/Setup-Windows)
 
 ## Trouple shooting 
-* If you have any problems look [here]()
+* If you have any problems look [here](https://github.com/Klettner/MM-Remote/wiki/Trouble-shooting)
