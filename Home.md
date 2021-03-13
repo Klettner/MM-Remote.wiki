@@ -10,5 +10,8 @@ If anything in the wiki is unclear or you spot typos in the text, feel free to e
 * For Android have a look at [Installation Android](https://github.com/Klettner/MM-Remote/wiki/Installation-Android)
 * For Windows have a look at [Installation Windows](https://github.com/Klettner/MM-Remote/wiki/Installation-Windows)
 
+## Getting started
+* The first steps with the app are described [here](https://github.com/Klettner/MM-Remote/wiki/Getting-started)
+
 ## Trouple shooting 
 * If you have any problems look [here](https://github.com/Klettner/MM-Remote/wiki/Trouble-shooting)
