@@ -1,5 +1,5 @@
 ### Important ###
-* Have a look at the required [Dependencies](https://github.com/Klettner/MM-Remote/wiki/Dependencies) first. The app will not work without those.
+* Have a look at the required [Dependencies](https://github.com/Klettner/MM-Remote/wiki/Dependencies) first. The app will not work otherwise.
 
 ### Installation option 1 (easy) ###
 Click [here](https://github.com/Klettner/MM-Remote/releases) and choose the latest release. Pick the **app-release.apk** file and download [:arrow_down:](https://github.com/Klettner/MM-Remote/releases) it. This file should be compatible with every android phone. Once the file is downloaded to your phone, click it to install the app. A warning will popup as this app was not downloaded from the app store. If you ignore this warning, the app will install, and you're done. 
