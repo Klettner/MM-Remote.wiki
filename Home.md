@@ -1,6 +1,6 @@
 ## Welcome to the wiki of MM-Remote ##  
 MM-Remote is an Android 📱 and Windows 💻 app to control your [**MagicMirror**](https://magicmirror.builders/) remotely.  
-If anything is unclear or you spot typos in the text, feel free to edit the wiki.
+If anything in the wiki is unclear or you spot typos in the text, feel free to edit it by yourselfe.
 
 ## Setup
 * For Android look [here](https://github.com/Klettner/MM-Remote/wiki/Setup-Android)
