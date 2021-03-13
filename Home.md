@@ -1,0 +1,10 @@
+## Welcome to the wiki of MM-Remote ##  
+MM-Remote is an Android 📱 and Windows 💻 app to control your [**MagicMirror**](https://magicmirror.builders/) remotely.  
+If anything is unclear or you spot typos in the text, feel free to edit the wiki.
+
+## Setup
+* For Android look [here]()
+* For Windows look [here]()
+
+## Trouple shooting 
+* If you have any problems look [here]()
