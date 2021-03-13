@@ -7,4 +7,4 @@ Have a look at [getting started](https://github.com/Klettner/MM-Remote#getting-s
 ### Option 2 (compile the app by yourself) ###
 First you need to clone this repository with Git. The app is written in **Dart** with the help of googles **Flutter** framework. To compile the app you need to set up Flutter if you haven't done so already. If you have never used Flutter before, there is a good [installation guide and documentation](https://flutter.dev/docs/get-started/install) available. After Flutter is set up, run ```flutter build apk``` or ```flutter build apk --split-per-abi``` in your terminal to create the apk files.
 
-Have a look at [getting started](https://github.com/Klettner/MM-Remote#getting-started) to find additional information on how to setup the app correctly.
+Have a look at [getting started](https://github.com/Klettner/MM-Remote/wiki/Getting-started) to find additional information on how to setup the app correctly.
