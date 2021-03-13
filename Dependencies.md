@@ -4,7 +4,7 @@
 | [MMM-Remote-Control](https://github.com/Jopyth/MMM-Remote-Control) (version 2.2.0 or higher)| Communication between app and mirror |
     
 ### Optional (without these, some default commands won't work): ###
-If you do not use all the optional dependencies some default commands won't work, but such commands can be hidden in the settings.  
+If you do not use all the optional dependencies some default commands won't work, but such commands can be hidden in the settings of MM-Remote.  
 
 | Module | Usage |  
 | ------ |------ |  
