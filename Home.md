@@ -3,8 +3,8 @@ MM-Remote is an Android 📱 and Windows 💻 app to control your [**MagicMirror
 If anything is unclear or you spot typos in the text, feel free to edit the wiki.
 
 ## Setup
-* For Android look [here]()
-* For Windows look [here]()
+* For Android look [here](https://github.com/Klettner/MM-Remote/wiki/Setup-Android)
+* For Windows look [here](https://github.com/Klettner/MM-Remote/wiki/Setup-Windows)
 
 ## Trouple shooting 
 * If you have any problems look [here]()
