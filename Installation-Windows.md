@@ -1,5 +1,6 @@
 ### Important ###
 * Have a look at the required [Dependencies](https://github.com/Klettner/MM-Remote/wiki/Dependencies) first. The app will not work otherwise.
+* Also keep in mind that Flutter for windows desktop is still in beta, therefore the user experience might not be perfect
 
 ### Option 1 (easy) ###
 Click [here](https://github.com/Klettner/MM-Remote/releases) and choose the latest release. Pick the **MM-Remote_windows.7z** file and download [:arrow_down:](https://github.com/Klettner/MM-Remote/releases) it. Once the file is downloaded to your pc, you can put it to a location of your choice and unzip it. To start the desktop app simply double click the **mm_remote** file. You can also right-click it and choose __pin to start/taskbar__ in this way you don't need to search for the file next time. 
