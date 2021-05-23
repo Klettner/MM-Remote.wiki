@@ -22,4 +22,4 @@ the **HOME** tab, go to settings and check :white_check_mark: the default comman
 should be displayed. Keep in mind, if you don't use all the modules mentioned under dependencies, some buttons might not
 work (e.g. changing the displayed UI-pages of your mirror via the left and right arrows on the bottom only works if you 
 are using the MMM-Pages module). You can always create you own commands in the **CUSTOM-COMMANDS** tab to extend the 
-functionalities of the app. If there are any MagicMirror modules for which it is impractical to create your own **CUSTOM-COMMANDS** (e.g. because you need text input fields, a slider or many buttons) let me know, I might consider creating :wrench: a default command for it in future releases.  
+functionalities of the app. For more detailed instructions look at [wiki/custom-commands](https://github.com/Klettner/MM-Remote/wiki/Custom-Commands). If there are any MagicMirror modules for which it is impractical to create your own **CUSTOM-COMMANDS** (e.g. because you need text input fields, a slider or many buttons) let me know, I might consider creating :wrench: a default command for it in future releases.  
