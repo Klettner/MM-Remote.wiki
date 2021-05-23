@@ -11,3 +11,4 @@ If you do not use all the optional dependencies some default commands won't work
 | [MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) | Controlling a photo-slideshow on the mirror |  
 | [MMM-Pages](https://github.com/edward-shen/MMM-pages) | Switching between different UI-pages |  
 | [MMM-StopwatchTimer](https://github.com/klettner/MMM-StopwatchTimer) | Controlling a timer/stop-watch on the mirror |  
+| [MMM-Volume](https://github.com/Anonym-tsk/MMM-Volume) | Changing the volume of the mirror |
