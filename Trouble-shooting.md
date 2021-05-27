@@ -12,3 +12,4 @@
       },
     },  
   ```
+ - If decreasing the brightness does only work for parts of the screen, you can have a look [here](https://github.com/Klettner/MM-Remote/issues/18#issuecomment-848423660)
